@@ -1,0 +1,88 @@
+Create a full-stack web application for travelers called "Wanderly".
+
+Tech Stack:
+- Frontend: HTML, CSS, JavaScript (Bootstrap for styling)
+- Backend: Python with Flask
+- Database: SQLite using SQLAlchemy
+- Authentication: Flask-Login
+- Maps: Leaflet.js
+- Chat: Flask-SocketIO
+- File Uploads: Flask-Uploads or Flask built-in upload handling
+
+Core Features:
+
+1. Authentication System
+- User registration (name, email, password)
+- Secure login and logout
+- Password hashing
+- Only logged-in users can access dashboards and features
+
+2. User Profile Page
+Each registered user should have a profile that displays:
+- Profile picture
+- Travel preferences (destination types, budget, travel style)
+- List of booked trips
+- Reviews and ratings given by the user
+- Edit profile option
+
+3. Photo Uploading
+- Users can upload travel photos
+- Photos are stored in a local uploads folder
+- Each photo can be associated with a destination
+- Display uploaded photos in a gallery
+
+4. Rate and Review System
+- Users can rate destinations (1–5 stars)
+- Users can write reviews
+- Display average rating per destination
+- Reviews linked to user profiles
+
+5. Booking System
+- Users can book travel slots or destinations
+- Store booking date, destination, and status
+- Display bookings in the user profile dashboard
+
+6. Interactive Map
+- Use Leaflet.js
+- Display destinations as markers on the map
+- Clicking a marker shows destination info, photos, rating, and reviews
+
+7. Travel Buddy Chat
+- Real-time chat system using Flask-SocketIO
+- Users can chat with other travelers
+- Simple chat rooms based on destination
+- Chat dashboard for users
+
+8. User Dashboard
+- Personalized dashboard after login
+- Quick access to:
+  - Bookings
+  - Chat rooms
+  - Uploaded photos
+  - Reviews
+  - Profile settings
+
+Project Structure:
+- app.py (main Flask app)
+- models.py (database models)
+- templates/
+  - login.html
+  - register.html
+  - dashboard.html
+  - profile.html
+  - map.html
+  - chat.html
+- static/
+  - css/
+  - js/
+  - uploads/
+- requirements.txt
+
+Additional Requirements:
+- Clean and well-commented code
+- Simple and responsive UI
+- Sample data for destinations
+- Error handling and form validation
+- Step-by-step comments explaining how the app works
+
+Make sure the app runs correctly on Replit with `python app.py` and includes instructions in comments on how to start the app.
